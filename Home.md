@@ -1,1 +1,1 @@
-Welcome to the dokka wiki!
+[Dokka implementation in Gradle Script plugins](https://github.com/Kotlin/dokka/wiki/Dokka-implementation-in-Gradle-Script-plugins)
