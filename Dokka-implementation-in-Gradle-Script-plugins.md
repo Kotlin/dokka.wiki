@@ -89,6 +89,7 @@
      * See the License for the specific language governing permissions and
      * limitations under the License.
      */
+
         task androidDokka(type: Exec, dependsOn: dokkaInitializer) {
             final byte srcDirsJavaNumber = (android.sourceSets.main.java.srcDirs != null) ? android.sourceSets.main.java.srcDirs.size() : 0
             final byte srcDirsKotlinNumber = (kotlinLanguage && (android.sourceSets.main.kotlin.srcDirs != null)) ? android.sourceSets.main.kotlin.srcDirs.size() : 0
@@ -141,6 +142,7 @@
      * See the License for the specific language governing permissions and
      * limitations under the License.
      */
+
         task coreDokka(type: Exec, dependsOn: dokkaInitializer) {
             final byte srcDirsJavaNumber = (sourceSets.main.java.srcDirs != null) ? sourceSets.main.java.srcDirs.size() : 0
             final byte srcDirsKotlinNumber = (kotlinLanguage && (sourceSets.main.kotlin.srcDirs != null)) ? sourceSets.main.kotlin.srcDirs.size() : 0
