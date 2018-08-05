@@ -1,6 +1,6 @@
 ### **[GradleMavenPush](https://github.com/Vorlonsoft/GradleMavenPush) Solution for Dokka implementation in/by Gradle Script plugins**
 
-### Android and not Android projects part:
+### Android and non-Android projects part:
 
     /*
      * Copyright 2018 Vorlonsoft LLC
@@ -125,7 +125,7 @@
             from "${buildDir}/javadoc"
         }
 
-### Other Java/Kotlin Projects (not Android) part:
+### Other Java/Kotlin Projects (non-Android) part:
 
     /*
      * Copyright 2018 Vorlonsoft LLC
