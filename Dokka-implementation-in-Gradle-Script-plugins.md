@@ -1,6 +1,7 @@
-### **[GradleMavenPush](https://github.com/Vorlonsoft/GradleMavenPush) Solution for Dokka implementation in Gradle Script plugins**
+[GradleMavenPush](https://github.com/Vorlonsoft/GradleMavenPush) Solution for Dokka implementation in Gradle Script plugins
+================
 
-### Android and non-Android projects part:
+## Android and non-Android projects part:
 
     /*
      * Copyright 2018 Vorlonsoft LLC
@@ -72,7 +73,7 @@
                 dokkaFatJarPath, dokkaFatJarVersion, "dokka-fatjar-${dokkaFatJarVersion}.jar")
     }
 
-### Android Java/Kotlin Projects part:
+## Android Java/Kotlin Projects part:
 
     /*
      * Copyright 2018 Vorlonsoft LLC
@@ -125,7 +126,7 @@
             from "${buildDir}/javadoc"
         }
 
-### Other Java/Kotlin Projects (non-Android) part:
+## Other Java/Kotlin Projects (non-Android) part:
 
     /*
      * Copyright 2018 Vorlonsoft LLC
