@@ -1,4 +1,4 @@
-### **[GradleMavenPush](https://github.com/Vorlonsoft/GradleMavenPush) Solution for Dokka implementation in/by Gradle Script plugins**
+### **[GradleMavenPush](https://github.com/Vorlonsoft/GradleMavenPush) Solution for Dokka implementation in Gradle Script plugins**
 
 ### Android and non-Android projects part:
 
