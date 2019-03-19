@@ -1,14 +1,25 @@
 ## When using Gradle plugin, I get "Could not resolve all files for configuration ':dokkaRuntime'. Could not find ..."
-Since 0.9.18 the Dokka runtime configuration has changed. You probably don't have `jcenter()` in your `repositories` block. Please see the example in [README](https://github.com/Kotlin/dokka/blob/master/README.md).
+Since 0.9.18 the Dokka runtime configuration has changed. You probably don't have `jcenter()` or Dokka repository in your `repositories` block. Please see the example in [README](https://github.com/Kotlin/dokka/blob/master/README.md).
 
 ## Migrating from older versions to 0.9.18
-If you use Gradle, please make sure, that you have a `repositories` block with `jcenter()` repository in it:
+If you use Gradle, please make sure, that you have a `repositories` block with some Dokka repository in it:
 ```
 buildscript {
     ...
 }
 repositories {
-    jcenter()
+    jcenter() 
+}
+```
+or
+```
+buildscript {
+    ...
+}
+repositories {
+    maven {
+        url 'https://dl.bintray.com/kotlin/dokka'
+    } 
 }
 ```
 
