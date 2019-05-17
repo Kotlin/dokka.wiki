@@ -1,3 +1,30 @@
+## Migrating from older versions to 0.9.19
+If you use maven, please rename your parameters:
+
+1. in `sourceLinks`:
+    - `dir` to `path`
+    - `urlSuffix` to `lineSuffix`
+      ```
+      <sourceLinks>
+          <link>
+              <dir>...</dir>
+              <url>...</url>
+              <urlSuffix>...</urlSuffix>
+          </link>
+      </sourceLinks>
+      ```
+      to
+      ```
+      <sourceLinks>
+          <link>
+              <path>...</path>
+              <url>...</url>
+              <lineSuffix>...</lineSuffix>
+          </link>
+      </sourceLinks>
+      ```
+2. `samplesDirs` to `samples` 
+
 ## When using Gradle plugin, I get "Could not resolve all files for configuration ':dokkaRuntime'. Could not find ..."
 Since 0.9.18 the Dokka runtime configuration has changed. You probably don't have `jcenter()` or Dokka repository in your `repositories` block. Please see the example in [README](https://github.com/Kotlin/dokka/blob/master/README.md).
 
