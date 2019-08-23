@@ -1,3 +1,32 @@
+### How does documenting multiplatform projects work?
+Since version 0.9.19 dokka supports multiplatform projects by introducing a concept named 'pass'. A 'pass' is just a single execution of the Kotlin analyzer on a set of sources. Then, after all passes have been executed, dokka merges the outputs into a final result. For example, when you have `jvm` and `js` platforms defined in dokka configuration: 
+```groovy
+dokka {
+  multiplatform {
+    js {}
+    jvm {}
+  }
+}
+```
+the documentation is generated for the `js` sources, then for the `jvm` sources and then it is merged into one. The separation of documentation causes duplication of configuration options for each platform. 
+
+For convenience, there is also a reserved block called `global`, which is a top-level configuration of `perPackageOptions`, `externalDocumentationLinks`, and `sourceLinks` shared by every platform. Eg.
+```groovy
+dokka {
+  multiplatform {
+    global {
+      perPackageOption {
+        prefix = "com.somePackage"
+        suppress = true
+      }
+    }
+    js {}
+    jvm {}
+  }
+}
+```
+will result in suppressing packages with the `com.somePackage` prefix on every platform.
+
 ### Migrating from older versions to 0.9.19
 
 ##### Maven:
