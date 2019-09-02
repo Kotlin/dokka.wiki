@@ -1,6 +1,6 @@
 * [Home](https://github.com/Kotlin/dokka/wiki)
 * [FAQ](https://github.com/Kotlin/dokka/wiki/faq)
-  * [Migrating to 0.9.19](https://github.com/Kotlin/dokka/wiki/faq#migrating-from-older-versions-to-0919)
+  * [Migrating to 0.10.0](https://github.com/Kotlin/dokka/wiki/faq#migrating-from-older-versions-to-0919)
   * [Migrating to 0.9.18](https://github.com/Kotlin/dokka/wiki/faq#migrating-from-older-versions-to-0918)
   * [\"Could not resolve...\"](https://github.com/Kotlin/dokka/wiki/faq#when-using-gradle-plugin-i-get-could-not-resolve-all-files-for-configuration-dokkaruntime-could-not-find-)
   * [\"Can't find node by signature...\"](https://github.com/Kotlin/dokka/wiki/faq#dokka-complains-about-cant-find-node-by-signature-)
