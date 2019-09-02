@@ -1,5 +1,5 @@
 ### How does documenting multiplatform projects work?
-Since version 0.9.19 dokka supports multiplatform projects by introducing a concept named 'pass'. A 'pass' is just a single execution of the Kotlin analyzer on a set of sources. Then, after all passes have been executed, dokka merges the outputs into a final result. For example, when you have `jvm` and `js` platforms defined in dokka configuration: 
+Since version 0.10.0 dokka supports multiplatform projects by introducing a concept named 'pass'. A 'pass' is just a single execution of the Kotlin analyzer on a set of sources. Then, after all passes have been executed, dokka merges the outputs into a final result. For example, when you have `jvm` and `js` platforms defined in dokka configuration: 
 ```groovy
 dokka {
   multiplatform {
@@ -27,7 +27,7 @@ dokka {
 ```
 will result in suppressing packages with the `com.somePackage` prefix on every platform.
 
-### Migrating from older versions to 0.9.19
+### Migrating from older versions to 0.10.0
 
 ##### Maven:
 If you use maven, please rename your parameters:
@@ -94,7 +94,7 @@ buildscript {
     }
     dependencies {
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-        classpath "org.jetbrains.dokka:dokka-gradle-plugin:0.9.19"
+        classpath "org.jetbrains.dokka:dokka-gradle-plugin:0.10.0"
     }
 }
 ...
@@ -103,7 +103,7 @@ repositories {
 }
 dependencies {
     ...
-    dokkaRuntime "org.jetbrains.dokka:dokka-fatjar:0.9.19"
+    dokkaRuntime "org.jetbrains.dokka:dokka-fatjar:0.10.0"
 }
 
 dokka {
