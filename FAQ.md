@@ -29,6 +29,108 @@ will result in suppressing packages with the `com.somePackage` prefix on every p
 
 ### Migrating from older versions to 0.10.0
 
+#### Gradle
+Due to the multiplatform projects support, some parameters were moved from the top-level task scope to the `configuration` and `multiplatform` blocks. There can be only one `configuration` or `multiplatform` block in the task configuration. Inside the `multiplatform` block you can specify parameters for each platform. Each platform configuration is a named closure inside the block. The name is arbitrary, but to use the automatic extraction of source roots and classpath, the name must be the same as in Kotlin Gradle Plugin. The parametes are the same as in the `configuration` block and are listed in the README.md. Please see the example projects for reference.
+
+As an example, this configuration:
+```groovy
+[Old]
+dokka {
+    moduleName = 'data'
+    outputFormat = 'html'
+    outputDirectory = "$buildDir/dokka"
+    reportUndocumented = true 
+    classpath = [new File("$buildDir/other.jar")]
+    sourceRoot {
+        // Path to source root
+        path = "src" 
+        // See platforms section of documentation 
+        platforms = ["JVM"] 
+    }
+    jdkVersion = 6
+}
+```
+changed to this: (if the project is a single-platform one)
+```groovy
+[New]
+dokka {
+    outputFormat = 'html'
+    outputDirectory = "$buildDir/dokka"
+    
+    configuration {
+        moduleName = 'data'
+        reportUndocumented = true 
+        platform = "JVM"  
+        classpath = [new File("$buildDir/other.jar")]
+        sourceRoot {
+            path = "src" 
+        }
+        jdkVersion = 6 
+    }
+}
+```
+Other changes:
+* `linkMapping` changed to `sourceLink`:
+```groovy
+[Old]
+    linkMapping {
+        dir = "src/main/kotlin" 
+        url = "https://github.com/cy6erGn0m/vertx3-lang-kotlin/blob/master/src/main/kotlin" 
+        suffix = "#L"
+    }
+```
+
+```groovy
+[New]
+    sourceLink {
+        path = "src/main/kotlin"
+        url = "https://github.com/cy6erGn0m/vertx3-lang-kotlin/blob/master/src/main/kotlin"
+        lineSuffix = "#L"
+    }
+```
+* `packageOptions` changed to `perPackageOption`:
+```groovy
+[Old]
+    packageOptions {
+        prefix = "kotlin" 
+        skipDeprecated = false
+        reportUndocumented = true 
+        includeNonPublic = false
+    }
+```
+```groovy
+[New]
+    perPackageOption {
+        prefix = "kotlin" 
+        skipDeprecated = false
+        reportUndocumented = true
+        includeNonPublic = false
+    }
+```
+* `sourceDirs` changed to `sourceRoots`:
+```groovy 
+[Old]
+    sourceDirs = files('src/main/kotlin')
+```
+```groovy
+[New]
+    sourceRoots = [files('src/main/kotlin')]
+```
+* `platforms` was dropped from `sourceRoot` due to the multiplatform support. Please refer to the `Platforms` section of the README 
+```groovy
+[Old]
+    sourceRoot {
+        path = "src" 
+        platforms = ["JVM"] 
+    }
+```
+```groovy
+[New]
+    sourceRoot {
+        path = "src" 
+    }
+```
+
 ##### Maven:
 If you use maven, please rename your parameters:
 
@@ -111,10 +213,6 @@ dokka {
     outputDirectory = "$buildDir/dokkaHtml"
 }
 ```
-
-#### Gradle configuration
-Due to multiplatform projects support, some parameters were moved from the top-level task scope to the `configuration` and `multiplatform` blocks. There can be only one `configuration` or `multiplatform` block in the task configuration. Inside the `multiplatform` block you can specify parameters for each platform. Each platform configuration is a named closure inside the block. The name is arbitrary, but to use the automatic extraction of source roots and classpath, the name must be the same as in Kotlin Gradle Plugin. The parametes are the same as in the `configuration` block and are listed in the README.md. Please see the example projects for reference.
-
 
 ### Migrating from older versions to 0.9.18
 If you use Gradle, please make sure, that you have a `repositories` block with some Dokka repository in it:
