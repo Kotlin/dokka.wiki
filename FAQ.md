@@ -157,6 +157,7 @@ If you use maven, please rename your parameters:
       </sourceLinks>
       ```
 2. `samplesDirs` to `samples` 
+3. `reportNotDocumented` to `reportUndocumented` 
 
 ##### Dokka FatJar:
 If you have `dokkaFatJar` in your Gradle build script you have to pass it in the `dokkaRuntime` configuration. For example from:
