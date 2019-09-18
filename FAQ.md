@@ -28,6 +28,7 @@ dokka {
 will result in suppressing packages with the `com.somePackage` prefix on every platform.
 
 ### Migrating from older versions to 0.10.0
+Please note that this version introduces two new blocks for configuring dokka - `configuration` and `multiplatform`. This means that configurations from older dokka versions have to be changed appropriately.
 
 #### Gradle
 Due to the multiplatform projects support, some parameters were moved from the top-level task scope to the `configuration` and `multiplatform` blocks. There can be only one `configuration` or `multiplatform` block in the task configuration. Inside the `multiplatform` block you can specify parameters for each platform. Each platform configuration is a named closure inside the block. The name is arbitrary, but to use the automatic extraction of source roots and classpath, the name must be the same as in Kotlin Gradle Plugin. The parametes are the same as in the `configuration` block and are listed in the README.md. Please see the example projects for reference.
