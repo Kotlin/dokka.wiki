@@ -255,7 +255,8 @@ repositories {
 ```
 
 ### When using Gradle plugin, I get "Stack overflow exception"
-Please make sure you don't use the `javadoc` output format with mutiplatform projects
+Please make sure you don't use the `javadoc` output format with mutiplatform projects.
+Please also verify that you have included `jcenter()` in the `repositories{}` block
 
 
 ### When using Gradle plugin, I get "Could not resolve all files for configuration ':dokkaRuntime'. Could not find ..."
