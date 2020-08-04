@@ -27,9 +27,9 @@ dokka {
 ```
 will result in suppressing packages with the `com.somePackage` prefix on every platform.
 
-## Changes between 0.10.x and 1.4-M3
+## Migrating to 1.4.0-rc
 
-There are two main changes between dokka 0.10.x and 1.4-M3
+There are two main changes between dokka 0.10.x and 1.4.0-rc
 
 The first is the introduction of plugability - new documentation creating process is divided into several steps and each step provides extension points to be used. To learn more about new dokka pipeline and possible plugins, please read Developer's guide.
 
@@ -75,7 +75,6 @@ dokka {
 ##### New
 ```groovy
 dokkaHtml { // or dokkaGfm, dokkaJekyll, ...
-    outputDirectory = "$buildDir/dokka"
 
     dokkaSourceSets {
         commonMain {}
@@ -143,7 +142,6 @@ kotlin {  // Kotlin Multiplatform plugin configuration
 }
 
 dokkaHtml { // or dokkaGfm, dokkaJekyll, ...
-    outputDirectory = "$buildDir/dokka"
 
     dokkaSourceSets { 
         val customNameMain by creating { // The same source set name as in Kotlin Multiplatform plugin, so the sources are fetched automatically
@@ -175,8 +173,6 @@ dokkaMultimodule {
     documentationFileName = "README.md"
     // output format for rendering multimodule page (accepts the same values as regular dokka task)
     outputFormat = "html"
-    // output directory for page
-    outputDirectory = "$buildDir/dokka"
 }
 ```
 
