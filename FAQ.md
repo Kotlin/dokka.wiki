@@ -43,6 +43,7 @@ Format selection is now done using plugins with dokka providing preconfigured ta
 * `moduleName` has changed to `moduleDisplayName`
 * `targets` has been dropped. Declaration merging is now done by the source set mechanism. Name customization can be done using `displayName` property
 * `outputFormat` has been dropped. Format can be selected with appropriate plugins, please refer to the README
+* `outputDirectory` has default value `"$buildDir/dokka"` and does not need to be specified unless custom output directory is needed 
 
 #### Groovy
 ##### Old
