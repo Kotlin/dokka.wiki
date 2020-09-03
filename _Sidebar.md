@@ -1,6 +1,7 @@
 * [Home](https://github.com/Kotlin/dokka/wiki)
 * [FAQ](https://github.com/Kotlin/dokka/wiki/faq)
-  * [Migrating to 1.4.0-rc](https://github.com/Kotlin/dokka/wiki/faq#migrating-from-older-versions-to-140rc)
+  * [Migrating to 1.4.0](https://github.com/Kotlin/dokka/wiki/faq#migrating-to-140)
+  * [Migrating to 1.4.0-rc](https://github.com/Kotlin/dokka/wiki/faq#migrating-to-140-rc)
   * [Migrating to 0.10.0](https://github.com/Kotlin/dokka/wiki/faq#migrating-from-older-versions-to-0100)
   * [Migrating to 0.9.18](https://github.com/Kotlin/dokka/wiki/faq#migrating-from-older-versions-to-0918)
   * [\"Could not resolve...\"](https://github.com/Kotlin/dokka/wiki/faq#when-using-gradle-plugin-i-get-could-not-resolve-all-files-for-configuration-dokkaruntime-could-not-find-)
