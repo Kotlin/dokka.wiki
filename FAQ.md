@@ -27,6 +27,9 @@ dokka {
 ```
 will result in suppressing packages with the `com.somePackage` prefix on every platform.
 
+## Migrating to 1.4.0
+Please take a look at [the migration guide in the repository](https://github.com/Kotlin/dokka/blob/master/runners/gradle-plugin/MIGRATION.md)
+
 ## Migrating to 1.4.0-rc
 
 There are two main changes between dokka 0.10.x and 1.4.0-rc
