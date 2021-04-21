@@ -1,4 +1,7 @@
 ## How does documenting multiplatform projects work?
+
+** Multiplatform support has changed in 1.4.30, a detailed description will be available shortly. **
+
 Since version 0.10.0 dokka supports multiplatform projects by introducing a concept named 'pass'. A 'pass' is just a single execution of the Kotlin analyzer on a set of sources. Then, after all passes have been executed, dokka merges the outputs into a final result. For example, when you have `jvm` and `js` platforms defined in dokka configuration: 
 ```groovy
 dokka {
