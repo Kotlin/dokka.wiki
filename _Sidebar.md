@@ -1,4 +1,4 @@
-* [Home](https://github.com/Kotlin/dokka/wiki)
+`> `* [Home](https://github.com/Kotlin/dokka/wiki)
 * [FAQ](https://github.com/Kotlin/dokka/wiki/faq)
   * [Migrating to 1.4.0](https://github.com/Kotlin/dokka/wiki/faq#migrating-to-140)
   * [Migrating to 1.4.0-rc](https://github.com/Kotlin/dokka/wiki/faq#migrating-to-140-rc)
